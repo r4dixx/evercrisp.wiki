@@ -1,12 +1,12 @@
 As you probably figured it out, most things must be backed up using `evercrisp` and its git-like functionalities. However, some stuff must be done manually.
   
-## First of all, let's have a clean state
+## 1. First of all, let's have a clean state
 
 - Make sure everything is ok when you run `evercrisp status`
 - Upgrade everything: `update_all`
 - reboot
 
-## Now let's backup
+## 2. Now let's backup
 
 - Save existing Homebrew formulaes and App store installs as a list (review `.package_lists/Brewfile` and add/remove entries according to your needs)
 ```sh
