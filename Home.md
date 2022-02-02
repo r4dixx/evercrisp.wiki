@@ -59,4 +59,4 @@ evercrisp push
 
 ## 4. Going further
 
-Read the [Backup](https://github.com/r4dixx/evercrisp/wiki/Backup) and [Setup](https://github.com/r4dixx/evercrisp/wiki/Setup) section for more advanced configuration steps
+Read the [Backup](https://github.com/r4dixx/evercrisp/wiki/Backup) and [Setup](https://github.com/r4dixx/evercrisp/wiki/Setup) sections for more advanced configuration steps
