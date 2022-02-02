@@ -1,14 +1,12 @@
-## Configure a new installation
-
 This guide assumes you're starting fresh (this is recommended). No migration, no anything. This is for the better.
 
 If you're looking for how to migrate your configuration, check out [BACKUP.md](BACKUP.md).
 
 Tested on: Macbook Pro 2021 - M1 Pro - macOS Monterey 12.2
 
-### 1. Pre-requisites
+## 1. Pre-requisites
 
-#### a. Basic software
+### a. Basic software
 
 - Install all software updates:
 ```sh
@@ -36,7 +34,7 @@ brew analytics off
 sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
-#### b. Secrets
+### b. Secrets
 
 - Setup gpg
 ```sh
@@ -54,7 +52,7 @@ open /Applications/Secretive.app
 
 Create private keys and add their public equivalent where needed (GitLab, GitHub...)
 
-#### c. Git
+### c. Git
 
 Several profiles according to folders can be created in `.gitconfig`.
 
@@ -79,7 +77,7 @@ Profiles usually contain at least the following:
     signingkey = yoursignaturekey
 ```
 
-### 2. Get crispy!
+## 2. Get crispy!
 
 - Clone this repo into a bare repository:  
 ```sh
@@ -120,7 +118,7 @@ open $HOME/.evercrisp-backup
 
 - Setup user in `.evercrisp/config` (usually the same than `git_config_user_perso`)
 
-### 3. Software installation
+## 3. Software installation
   
 The following steps will take a while. It is recommended to not touch anything during this time. Password can be asked several times during this process
 
@@ -146,7 +144,7 @@ xargs npm install --global < npm_list
 
 Run `asdf reshim` if some languages seem inexistant despite being installed
 
-### 4. Additional Configuration
+## 4. Additional Configuration
 
 - Android Studio:
   - https://www.jetbrains.com/help/idea/sharing-your-ide-settings.html#settings-repository
