@@ -56,3 +56,7 @@ evercrisp add file
 evercrisp commit -m "Adding new file to my dotfiles"
 evercrisp push
 ```
+
+## 4. Going further
+
+Read the [Backup](https://github.com/r4dixx/evercrisp/wiki/Backup) and [Setup](https://github.com/r4dixx/evercrisp/wiki/Setup) section for more advanced configuration steps
