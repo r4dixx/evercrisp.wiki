@@ -1,3 +1,5 @@
+## 1. HowTo
+
 - Clone this repo into a bare repository:  
 ```sh
 git clone --bare git@github.com:r4dixx/evercrisp.git $HOME/.evercrisp
@@ -41,11 +43,11 @@ Don't care about them? Delete the folder.
 
 Do as you please but if you want to be on the safe side leave this folder as is and move on. Better safe than sorry.
 
-## Warning
+## 2. Warning
 
 Be careful to never ever ever share any gpg key, ssh key or other secret publicly. If you want to be on the safe side, I recommend you create a private repository and use this repository as upstream.
 
-## Now simply use `evercrisp` just like you would use `git`
+## 3. Now simply use `evercrisp` just like you would use `git`
 
  You can add, commit, pull, push any new or existing file. Here's a simple example:
 
